@@ -10247,7 +10247,7 @@ UICorner=Window.UICorner-(Window.UIPadding/2),
 Gap=Window.NewElements and 1 or 6,
 
 TabPaddingX=4+(Window.UIPadding/2),
-TabPaddingY=8+(Window.UIPadding/2),
+TabPaddingY=20+(Window.UIPadding/2),
 TitlePaddingY=0,
 }
 
